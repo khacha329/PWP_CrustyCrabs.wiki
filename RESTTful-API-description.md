@@ -137,7 +137,14 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+The Inventory Management Web API would be implemented as a CRUD RESTful API. A CRUD REST API (Create, Read, Update, Delete Representational State Transfer Application Programming Interface) is a widely adopted design pattern for building web services. This API provides a means to create, read, update, and delete items in the inventory management system using HTTP methods (POST, GET, PUT, and DELETE). The API facilitates efficient storage, retrieval, modification, and deletion of inventory data for management purposes. This type of API is crucial for managing the warehouse and catalogue items, tracking available items, and ordering new items. It also allows warehouse managers and staff to perform their tasks efficiently.
+
+Inventory Management frameworks can be commonly found in almost all medium to multi-national sized companies since they enable for efficient tracking of resources and their management. Each company may or may not have a customized Inventory Management System (IMS) to help fulfill their needs and some can even be found as open-source projects on Github. Two such examples are [GreaterWMS](https://github.com/GreaterWMS/GreaterWMS) and [Part-DB](https://github.com/Part-DB/Part-DB-server)
+.
+
+[GreaterWMS](https://github.com/GreaterWMS/GreaterWMS) is a large open-source inventory management system that was at one point used by Ford for its Asia-Pacific after-sales logistics warehouse supply chain process. It offers a range of functionalities to streamline warehouse operations and improve efficiency. One of the key features of GreaterWMS is its ability to load data from the server, which allows for real-time tracking and management of inventory. GreaterWMS provides dedicated API functionality for warehouse and supplier managament.
+
+[Part-DB](https://github.com/Part-DB/Part-DB-server) is an open-source inventory management system designed specifically for electronic parts. It offers a comprehensive set of features to manage and track inventory effectively. The project provides API functionality to manage electronic parts such as: Each part can be assigned to a category, footprint, manufacturer, and multiple store locations. Price information can be added, and parts can be grouped using tags. Various files like datasheets or pictures can be associated with the parts for easy reference. The project is smaller compared to GreaterWMS and caters to hobbyists who want to keep track of their private electronic parts inventory instead of a company. 
 
 ---
 
@@ -149,5 +156,5 @@ The purpose of this task is to get more familiar with what an API is. This will 
 |repo and wiki setup|khalil chakal| 0.5h| 
 |writing main concepts and relations |khalil chakal|1h| 
 |writing overview |Connor |1h| 
-|||| 
+|Related Work| Talha Zeeshan | 1h | 
 |||| 
