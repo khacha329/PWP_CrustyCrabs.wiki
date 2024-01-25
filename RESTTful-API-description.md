@@ -107,7 +107,7 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: *Clients that could effectively utilize our warehouse management API are e-commerce or brick and mortar stores with multiple warehouses and multiple suppliers. For example, a grocery store warehouse web application would provide employees with access to stored inventory data. This application would allow users to read, modify, and insert new data related to product availability. For instance, by clicking on a specific product, users could view details such as current stock levels, pricing, and supplier information. Connecting the products to the supplier would allow for seamless restocking of products.*
 
 
 
