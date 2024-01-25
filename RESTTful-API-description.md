@@ -148,5 +148,6 @@ The purpose of this task is to get more familiar with what an API is. This will 
 |Meeting|All| 1.5h| 
 |repo and wiki setup|khalil chakal| 0.5h| 
 |writing main concepts and relations |khalil chakal|1h| 
+|writing overview |Connor |1h| 
 |||| 
 |||| 
