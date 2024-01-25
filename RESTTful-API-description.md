@@ -95,7 +95,9 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+The API allows the warehouse staff to register and update information about items and goods available in the warehouse and their supliers. The system stores all available items. Each item has mandatory attributes that are: a name, price, a category that helps classify items, quantity, location of the warehouse if multiple warehouses. All the supliers that could sell items are stored in a database that acts as a catalogue of items with mandatory attributes that are: supplier name, category of goods to clasify items, available items, quantity available per item, price and location of suppliers. Items can be obtained/bought from any supplier that has them available. Remaining items quanitity in the warehouse can be checked by the warehouse staff. for example a staff member could check how many items are remaining the warehouse and also check how many items can be ordered from the suppliers and then make a decision to order more items or not.
+
+![alt text](https://github.com/khacha329/PWP_CrustyCrabs/wiki/uploads/PWP_DL1.png?raw=true)
 
 ---
 
@@ -143,8 +145,8 @@ The purpose of this task is to get more familiar with what an API is. This will 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Meeting|All| 1.5h| 
+|repo and wiki setup|khalil chakal| 0.5h| 
+|writing main concepts and relations |khalil chakal|1h| 
 |||| 
 |||| 
