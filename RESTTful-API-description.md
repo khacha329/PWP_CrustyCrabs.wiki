@@ -59,8 +59,14 @@ A really short version of an overview for the RESTful Web API could be:
 </details>
 
 ---
+The inventory manager Web API offers functionalities for warehouse managers / staff mainly focused on tracking currently available items and ordering new items from a catalogue.  
+Warehouse managers (identified by providing credentials) can both add, modify, and delete both suppliers and items from the catalogue as well as everything which a normal staff member can do. Staff members can add, delete, and modify items in the warehouse. 
+Additionally, items in both the warehouse and the catalogue can be searched by name, quantity, price, and category. 
 
-:pencil2: *Write your description here*
+This API will be part of the larger software that franchise (eg. K-Market) uses to run its stores. The software would provide a UI with an overview of all the currently available items in the warehouse / catalogue that could be sorted by price, category, etc. 
+All the functionality the API provides would be provided through a user interface.
+Additionally dashboards based on the warehouse inventory would show information regarding what is running low, sales, how full the warehouse is divided into categories,…
+When items are bought by costumers they would automatically be subtracted from the warehouse. When they are resupplied by a warehouse manager they would automatically be added. Apart from inventory management this software could for example also contain staff information, shift-plans, vacation-plans, current and upcoming sales, revenue statistics, ...
 
 ---
 
