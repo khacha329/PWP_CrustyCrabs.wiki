@@ -157,4 +157,4 @@ Inventory Management frameworks can be commonly found in almost all medium to mu
 |writing main concepts and relations |khalil chakal|1h| 
 |writing overview |Connor |1h| 
 |Related Work| Talha Zeeshan | 1h | 
-|||| 
+|API Uses |Alexis Chambers|1h | 
