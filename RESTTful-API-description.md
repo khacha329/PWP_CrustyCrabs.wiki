@@ -66,7 +66,7 @@ Additionally, items in both the warehouse and the catalogue can be searched by n
 This API will be part of the larger software that franchise (eg. K-Market) uses to run its stores. The software would provide a UI with an overview of all the currently available items in the warehouse / catalogue that could be sorted by price, category, etc. 
 All the functionality the API provides would be provided through a user interface.
 Additionally dashboards based on the warehouse inventory would show information regarding what is running low, sales, how full the warehouse is divided into categories,…
-When items are bought by costumers they would automatically be subtracted from the warehouse. When they are resupplied by a warehouse manager they would automatically be added. Apart from inventory management this software could for example also contain staff information, shift-plans, vacation-plans, current and upcoming sales, revenue statistics, ...
+When items are bought by customers they would automatically be subtracted from the warehouse. When they are resupplied by a warehouse manager they would automatically be added. Apart from inventory management this software could be extended for example, to also contain staff information, shift-plans, vacation-plans, current and upcoming sales, revenue statistics. However, those are not part of the scope of this Web API and we will exclusively be focusing on the inventory management aspect of a larger system. 
 
 ---
 
@@ -161,8 +161,9 @@ Similar to the offering provided by Microsoft, both of the aforementioned projec
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Meeting|All| 1.5h| 
-|repo and wiki setup|khalil chakal| 0.5h| 
-|writing main concepts and relations |khalil chakal|1h| 
+|repo and wiki setup|Khalil Chakal| 0.5h| 
+|writing main concepts and relations |Khalil Chakal|1h| 
 |writing overview |Connor |1h| 
-|Related Work| Talha Zeeshan | 1h | 
 |API Uses |Alexis Chambers|1h | 
+|Related Work| Talha Zeeshan | 1h | 
+
