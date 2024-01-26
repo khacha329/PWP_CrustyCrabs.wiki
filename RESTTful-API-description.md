@@ -59,8 +59,14 @@ A really short version of an overview for the RESTful Web API could be:
 </details>
 
 ---
+The inventory manager Web API offers functionalities for warehouse managers / staff mainly focused on tracking currently available items and ordering new items from a catalogue.  
+Warehouse managers (identified by providing credentials) can both add, modify, and delete both suppliers and items from the catalogue as well as everything which a normal staff member can do. Staff members can add, delete, and modify items in the warehouse. 
+Additionally, items in both the warehouse and the catalogue can be searched by name, quantity, price, and category. 
 
-:pencil2: *Write your description here*
+This API will be part of the larger software that franchise (eg. K-Market) uses to run its stores. The software would provide a UI with an overview of all the currently available items in the warehouse / catalogue that could be sorted by price, category, etc. 
+All the functionality the API provides would be provided through a user interface.
+Additionally dashboards based on the warehouse inventory would show information regarding what is running low, sales, how full the warehouse is divided into categories,…
+When items are bought by costumers they would automatically be subtracted from the warehouse. When they are resupplied by a warehouse manager they would automatically be added. Apart from inventory management this software could for example also contain staff information, shift-plans, vacation-plans, current and upcoming sales, revenue statistics, ...
 
 ---
 
@@ -89,7 +95,9 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+The API allows the warehouse staff to register and update information about items and goods available in the warehouse and their supliers. The system stores all available items. Each item has mandatory attributes that are: a name, price, a category that helps classify items, quantity, location of the warehouse if multiple warehouses. All the supliers that could sell items are stored in a database that acts as a catalogue of items with mandatory attributes that are: supplier name, category of goods to clasify items, available items, quantity available per item, price and location of suppliers. Items can be obtained/bought from any supplier that has them available. Remaining items quanitity in the warehouse can be checked by the warehouse staff. for example a staff member could check how many items are remaining the warehouse and also check how many items can be ordered from the suppliers and then make a decision to order more items or not.
+
+![alt text](https://github.com/khacha329/PWP_CrustyCrabs/wiki/uploads/PWP_DL1.png?raw=true)
 
 ---
 
@@ -129,7 +137,14 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+The Inventory Management Web API would be implemented as a CRUD RESTful API. A CRUD REST API (Create, Read, Update, Delete Representational State Transfer Application Programming Interface) is a widely adopted design pattern for building web services. This API provides a means to create, read, update, and delete items in the inventory management system using HTTP methods (POST, GET, PUT, and DELETE). The API facilitates efficient storage, retrieval, modification, and deletion of inventory data for management purposes. This type of API is crucial for managing the warehouse and catalogue items, tracking available items, and ordering new items. It also allows warehouse managers and staff to perform their tasks efficiently.
+
+Inventory Management frameworks can be commonly found in almost all medium to multi-national sized companies since they enable for efficient tracking of resources and their management. Each company may or may not have a customized Inventory Management System (IMS) to help fulfill their needs and some can even be found as open-source projects on Github. Two such examples are [GreaterWMS](https://github.com/GreaterWMS/GreaterWMS) and [Part-DB](https://github.com/Part-DB/Part-DB-server)
+.
+
+[GreaterWMS](https://github.com/GreaterWMS/GreaterWMS) is a large open-source inventory management system that was at one point used by Ford for its Asia-Pacific after-sales logistics warehouse supply chain process. It offers a range of functionalities to streamline warehouse operations and improve efficiency. One of the key features of GreaterWMS is its ability to load data from the server, which allows for real-time tracking and management of inventory. GreaterWMS provides dedicated API functionality for warehouse and supplier managament.
+
+[Part-DB](https://github.com/Part-DB/Part-DB-server) is an open-source inventory management system designed specifically for electronic parts. It offers a comprehensive set of features to manage and track inventory effectively. The project provides API functionality to manage electronic parts such as: Each part can be assigned to a category, footprint, manufacturer, and multiple store locations. Price information can be added, and parts can be grouped using tags. Various files like datasheets or pictures can be associated with the parts for easy reference. The project is smaller compared to GreaterWMS and caters to hobbyists who want to keep track of their private electronic parts inventory instead of a company. 
 
 ---
 
@@ -137,8 +152,9 @@ The purpose of this task is to get more familiar with what an API is. This will 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Meeting|All| 1.5h| 
+|repo and wiki setup|khalil chakal| 0.5h| 
+|writing main concepts and relations |khalil chakal|1h| 
+|writing overview |Connor |1h| 
+|Related Work| Talha Zeeshan | 1h | 
 |||| 
