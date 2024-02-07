@@ -79,12 +79,59 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *The table can have the following structure*
 
+
+Warehouse Table:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|integer| >= 0 ||not null, unique|primary key| 
+|manager|string(64)|2 strings seperated by whitespace|first and lastname of warehouse manager||| 
+|location_id|integer|>= 0|||forgeign key (Location.id)|
+
+The warehouse table contain warehouses identified by their id and can additionaly specify the manager and location.
+
+Location Table:
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer| >= 0 ||not null, unique|primary key| 
+|latitude|float|[-90.0, 90.0]||||
+|longitude|float|[-180.0, 180.0]||||
+|country|string(64)|||not null, default = "Finland"||
+|postal_code|string(8)|||not null||
+|city|string(64)|||not null||
+|street_name|string(64)|||not null||
+|house_number|integer| >= 0||||
+
+The location table stores locations identified by their id. A location must atleast contain the country, postal_code, city and street_name and can specify house_number, latitude and longitude if needed.
+
+Stock Table:
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|item_id|integer| >=0 ||not null|primary key, foreign key (Item.id)| 
+|warehouse_id|integer| >=0 ||not null|primary key, foreign key (Warehouse.id)| 
+|quantity|integer| >=0||not null||
+|shelf_price|float|>=0||||
+
+The stock table tracks what items are in which warehouse by using item_id and warehouse_id as a primary key. The available quantity of an item must be specified while the shelf price is optional.
+
+Catalogue Table:
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|item_id|integer|>=0||not null|primary key, foreign key (Item.id)|
+|supplier_name|string(64)|||not null|primary key|
+|min_order|integer|>=1||||
+|order_price|float|||||
+
+The catalogue table stores which items can be bought from which suppliers (this combination is the primary key). Additionaly minimum order amounts and order prices can be speficied.
+
+Item Table:
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer| >=0||not null, unique|primary key|
+|name|string(64)|||not null||
+|category|string(64)|||||
+|weight|float|>=0.0||||
+
+The item table stores all availabe items identified by their id. An item must have a name and can have a category and weight. 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
@@ -127,8 +174,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Weekly|All|1h| 
+|Database structure: Tables + Desc.|Connor| 1.5h| 
 |||| 
 |||| 
 |||| 
