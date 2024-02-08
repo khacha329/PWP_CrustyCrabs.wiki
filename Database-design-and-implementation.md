@@ -133,7 +133,7 @@ Item Table:
 
 The item table stores all availabe items identified by their id. An item must have a name and can have a category and weight. 
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+![alt text](https://github.com/khacha329/PWP_CrustyCrabs/wiki/uploads/WarehouseUML.drawio%20(1).png)
 
 ---
 
