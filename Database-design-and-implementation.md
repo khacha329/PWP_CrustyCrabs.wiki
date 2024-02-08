@@ -176,6 +176,6 @@ The item table stores all availabe items identified by their id. An item must ha
 |:------: |:----------:|:----------------:|
 |Weekly|All|1h| 
 |Database structure: Tables + Desc.|Connor| 1.5h| 
-|||| 
+|Database Implementation|Talha|2.5h| 
 |||| 
 |||| 
