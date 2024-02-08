@@ -78,16 +78,16 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ---
 The SQLite database has been chosen for this project's development. It has been designed with the entity-relationship model in mind and it consists of 5 main tables:
 
-Warehouse Table: Represents an owned warehouse in the supermarket chain. It contains the following columns, warehouse_id, manager and locations_id. id represents the primary key of the table and therefore it won't accept any null or duplicate values. the warehouse_id also works as a foreign key in the Stock table explained below. the manager column is used to keep track of the responsible person to contact in the specific warehouse. location_id is a foreign key obtained from the location table described below to show the location of a specific warehouse.
+Warehouse: Represents an owned warehouse in the supermarket chain. It contains the following columns, warehouse_id, manager and locations_id. id represents the primary key of the table and therefore it won't accept any null or duplicate values. the warehouse_id also works as a foreign key in the Stock table explained below. the manager column is used to keep track of the responsible person to contact in the specific warehouse. location_id is a foreign key obtained from the location table described below to show the location of a specific warehouse.
 
 
-Location Table: Represents a location template that is used to know the location of a warehouse. it contains the following columns location_id, latitude,longitude, country, postal_code, city, street. location_id is both a primary key in this table and a foreign key to be used in the warehouse table described above. location_id cannot be null and has to be unique. latitude and longitude columns are used to locate the warehouse in GPS. The country column which is defaulted to final and cannot be null. Postal_code, city and street are all columns that detail the location of the warehouse and can't be null.
+Location: Represents a location template that is used to know the location of a warehouse. it contains the following columns location_id, latitude,longitude, country, postal_code, city, street. location_id is both a primary key in this table and a foreign key to be used in the warehouse table described above. location_id cannot be null and has to be unique. latitude and longitude columns are used to locate the warehouse in GPS. The country column which is defaulted to final and cannot be null. Postal_code, city, and street are all columns that detail the location of the warehouse and can't be null.
 
-Stock table: in a way, this is the most important table in the project as it links an item from the item table described below with a warehouse giving it a price and a quantity that the warehouse owns. The table has 4 columns as follows: item_id, warehouse_id, quantity and shelf_price. item_id is a  primary and a foreign key at the same time that can't be null it is used to reference an item from the item table. Similarly, warehouse_id is both a primary and foreign key that can't be null and is used to reference a warehouse from the warehouse table. finally, quantity and shelf_item are attributes that are specific to a specific item in a specific warehouse. quantity cannot be null while shelf_price can be unavailable or null.
+Stock: in a way, this is the most important table in the project as it links an item from the item table described below with a warehouse giving it a price and a quantity that the warehouse owns. The table has 4 columns as follows: item_id, warehouse_id, quantity and shelf_price. item_id is a  primary and a foreign key at the same time that can't be null it is used to reference an item from the item table. Similarly, warehouse_id is both a primary and foreign key that can't be null and is used to reference a warehouse from the warehouse table. finally, quantity and shelf_item are attributes that are specific to a specific item in a specific warehouse. quantity cannot be null while shelf_price can be unavailable or null.
 
-Catalogue table: this table represents what is available for the warehouse to purchase and restock. this table has 4 columns which are item_id, supplier_name, min_order and order_price. item_id here serves a similar purpose to the one described in the stock table a primary key used for this table. supplier_name is another primary key that can't be null and describes who are the items being supplied from. min_order and order_price are two attributes to describe the order made from the catalogue in quantity and price. min_order is required as the min allowed number of items to order per shipment and is restricted to more than one.
+Catalogue: this table represents what is available for the warehouse to purchase and restock. this table has 4 columns which are item_id, supplier_name, min_order and order_price. item_id here serves a similar purpose to the one described in the stock table a primary key used for this table. supplier_name is another primary key that can't be null and describes who are the items being supplied from. min_order and order_price are two attributes to describe the order made from the catalogue in quantity and price. min_order is required as the min allowed number of items to order per shipment and is restricted to more than one.
 
-Item table: this table is essentielly the building block of our project is describes what an item is and what characteristics it can have. It has 4 columns namely: item_id, name, category and weight. item_id being both a primary key and a foreign key to the catalogue and stock table. This value cannot be null or duplicate. name cannot be null. category and weight are extra attributes that could help describe the number and filter this table to specific requests\orders.
+Item: this table is essentielly the building block of our project is describes what an item is and what characteristics it can have. It has 4 columns namely: item_id, name, category and weight. item_id being both a primary key and a foreign key to the catalogue and stock table. This value cannot be null or duplicate. name cannot be null. category and weight are extra attributes that could help describe the number and filter this table to specific requests\orders.
 
 The database stores a collection of items, a collection of stocks, a collection of catalogues and a collection of warehouses. each stock represents an item being stored in a warehouse and each catalogue entry represents an item available in the catalogue to order. 
 
@@ -97,7 +97,7 @@ The database stores a collection of items, a collection of stocks, a collection 
 Warehouse Table:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer| >= 0 ||not null, unique|primary key| 
+|warehouse_id|integer| >= 0 ||not null, unique|primary key| 
 |manager|string(64)|2 strings seperated by whitespace|first and lastname of warehouse manager||| 
 |location_id|integer|>= 0|||forgeign key (Location.id)|
 
@@ -106,7 +106,7 @@ The warehouse table contain warehouses identified by their id and can additional
 Location Table:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer| >= 0 ||not null, unique|primary key| 
+|location_id|integer| >= 0 ||not null, unique|primary key| 
 |latitude|float|[-90.0, 90.0]||||
 |longitude|float|[-180.0, 180.0]||||
 |country|string(64)|||not null, default = "Finland"||
@@ -140,7 +140,7 @@ The catalogue table stores which items can be bought from which suppliers (this 
 Item Table:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer| >=0||not null, unique|primary key|
+|item_id|integer| >=0||not null, unique|primary key|
 |name|string(64)|||not null||
 |category|string(64)|||||
 |weight|float|>=0.0||||
