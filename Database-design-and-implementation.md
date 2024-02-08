@@ -98,10 +98,10 @@ Location Table:
 |country|string(64)|||not null, default = "Finland"||
 |postal_code|string(8)|||not null||
 |city|string(64)|||not null||
-|street_name|string(64)|||not null||
-|house_number|integer| >= 0||||
+|street|string(64)||Street name optionally followed by street number|not null||
 
-The location table stores locations identified by their id. A location must atleast contain the country, postal_code, city and street_name and can specify house_number, latitude and longitude if needed.
+
+The location table stores locations identified by their id. A location must atleast contain the country, postal_code, city and street (with number) and , latitude and longitude if needed.
 
 Stock Table:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
