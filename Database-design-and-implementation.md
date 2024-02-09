@@ -198,3 +198,4 @@ The item table stores all availabe items identified by their id. An item must ha
 |Database Implementation|Talha|2.5h| 
 |Database Structure: Diagram|Alexis|1h| 
 |Documentation|Khalil|1h| 
+|code review and meeting notes|Khalil|1h| 
