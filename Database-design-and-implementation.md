@@ -88,13 +88,13 @@ Represents an owned warehouse in the supermarket chain. It contains the followin
 ### _**Stock table**_
 in a way, this is the most important table in the project as it links an item from the item table described below with a warehouse giving it a price and a quantity that the warehouse owns. The table has 4 columns as follows: item_id, warehouse_id, quantity and shelf_price. item_id is a  primary and a foreign key at the same time that can't be null it is used to reference an item from the item table. Similarly, warehouse_id is both a primary and foreign key that can't be null and is used to reference a warehouse from the warehouse table. finally, quantity and shelf_item are attributes that are specific to a specific item in a specific warehouse. quantity cannot be null while shelf_price can be unavailable or null.
 
-### _**Catalogue table**_ 
+### _**Catalogue_Entry table**_ 
 this table represents what is available for the warehouse to purchase and restock. this table has 4 columns which are item_id, supplier_name, min_order and order_price. item_id here serves a similar purpose to the one described in the stock table a primary key used for this table. supplier_name is another primary key that can't be null and describes who are the items being supplied from. min_order and order_price are two attributes to describe the order made from the catalogue in quantity and price. min_order is required as the min allowed number of items to order per shipment and is restricted to more than one.
 
 ### _**Item table**_
 this table is essentielly the building block of our project is describes what an item is and what characteristics it can have. It has 4 columns namely: item_id, name, category and weight. item_id being both a primary key. This value cannot be null or duplicate. name cannot be null. category and weight are extra attributes that could help describe the number and filter this table to specific requests\orders.
 
-The database stores a collection of items, a collection of stocks, a collection of catalogues and a collection of warehouses. each stock represents an item being stored in a warehouse and each catalogue entry represents an item available in the catalogue to order. 
+The database stores a collection of items, a collection of stocks, a collection of catalogue entries and a collection of warehouses. each stock represents an item being stored in a warehouse and each catalogue entry represents an item available in the catalogue to order. 
 
 :pencil2: *The table can have the following structure*
 
@@ -132,7 +132,7 @@ The location table stores locations identified by their id. A location must atle
 
 The stock table tracks what items are in which warehouse by using item_id and warehouse_id as a primary key. The available quantity of an item must be specified while the shelf price is optional.
 
-### Catalogue Table:
+### Catalogue_Entry Table:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |item_id|integer|>=0||not null|primary key, foreign key (Item.id)|
@@ -140,7 +140,7 @@ The stock table tracks what items are in which warehouse by using item_id and wa
 |min_order|integer|>=1||||
 |order_price|float|||||
 
-The catalogue table stores which items can be bought from which suppliers (this combination is the primary key). Additionaly minimum order amounts and order prices can be speficied.
+The catalogue entry table stores which items can be bought from which suppliers (this combination is the primary key). Additionaly minimum order amounts and order prices can be speficied.
 
 ### Item Table:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
