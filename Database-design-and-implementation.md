@@ -152,7 +152,7 @@ The catalogue entry table stores which items can be bought from which suppliers 
 
 The item table stores all availabe items identified by their id. An item must have a name and can have a category and weight. 
 
-![alt text](https://github.com/khacha329/PWP_CrustyCrabs/wiki/uploads/WarehouseUML.drawio%20(1).png)
+![alt text](https://github.com/khacha329/PWP_CrustyCrabs/wiki/uploads/WarehouseUML.drawio%20(2).png)
 
 ---
 
