@@ -56,7 +56,13 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
+|LocationCollection    |/api/locations/|All addresses of warehouses|GET, POST|LocationCollection|
+|LocationItem          |/api/Locations/location_id/|A single location address of a warehouse|GET, PUT, DELETE|LocationItem|
+|ItemCollection        |/api/items/|All items in stock|GET, POST|ItemCollection|
+|ItemItem              |              |A single item in stock|GET, PUT, DELETE|ItemItem|
+|WarehouseCollection   |              |All warehouses|                      |             |
+|WarehouseItem         |              |As single warehouse|                      |             |
+|CatalogueEntry |              |                      |                      |             |
 |Resource Name 2       |              |                      |                      |             |
 
 ---
@@ -175,6 +181,7 @@ This section lists the additional features that will be graded as part of the AP
 </summary>
 <bloquote>
 Write a short rationale of how URL converters are used, including your thoughts on the possible trade-offs. Go through all URL parameters in your API and describe whether they use a converter, what property is used for converting, or why it's not using a converter.
+We implemented URL converters for the Location, Warehouse, and Item resources. 
 </bloquote>
 </details>
 
@@ -238,9 +245,9 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Meetings|All|3h| 
+|Location Resource Implementation|Alexis Chambers|3h| 
+|Wiki|Alexis Chambers|1.5h| 
 |||| 
 
 
