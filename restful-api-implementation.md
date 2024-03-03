@@ -216,26 +216,41 @@ Write a short description of your JSON schemas, including key decision making fo
 
 :pencil2: 
 Location Schema:
+
 latitude: "number"
+
 longitude: "number"
+
 country: "string", required
+
 postal_code: "string", required
+
 city: "string", required
+
 street: "string", required
 
 Item Schema:
+
 name: "string", required
+
 category: "string"
+
 weight: "number"
 
 Stock Schema:
+
 quantity: "integer", required
+
 shelf_price: "number"
 
 Catalogue Schema:
+
 supplier_name: "string", required
+
 min_order: "integer", required
+
 order_price: "number"
+
 
 
 ---
