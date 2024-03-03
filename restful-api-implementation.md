@@ -216,7 +216,7 @@ Write a short description of your JSON schemas, including key decision making fo
 ---
 
 :pencil2: 
-
+We use jsonschema validate to for each resource class.
 **Location Schema:**
 *latitude:* "number"
 *longitude:* "number"
