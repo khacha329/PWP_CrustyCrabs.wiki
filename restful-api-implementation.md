@@ -141,8 +141,7 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: 
-During testng, we encountered type errors while checking the put methods of resource classes.
+:pencil2: During testng, we encountered type errors while checking the put methods of resource classes.
 ---
 
 ## REST conformance
@@ -162,7 +161,9 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 :pencil2: 
 Addressability:
+
 Uniform interface:
+
 Statelessness: 
 
 ---
@@ -213,7 +214,29 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: 
+Location Schema:
+latitude: "number"
+longitude: "number"
+country: "string", required
+postal_code: "string", required
+city: "string", required
+street: "string", required
+
+Item Schema:
+name: "string", required
+category: "string"
+weight: "number"
+
+Stock Schema:
+quantity: "integer", required
+shelf_price: "number"
+
+Catalogue Schema:
+supplier_name: "string", required
+min_order: "integer", required
+order_price: "number"
+
 
 ---
 
