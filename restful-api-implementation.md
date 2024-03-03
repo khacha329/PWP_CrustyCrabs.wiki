@@ -190,7 +190,8 @@ We implemented URL converters for the Location, Warehouse, and Item resources.
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: URL converters connect path parameters and the app’s logic for smoother interaction and more readable code. The converters also reduce errors later on by ensuring the URL parameters are in the correct format initially. We also don’t need to repeat the same code in multiple files. 
+A possible tradeoff might be from adding this additional step to processing which could reduce performance with high-traffic.
 
 ---
 
