@@ -56,17 +56,17 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|LocationCollection    |/api/locations/|All addresses of warehouses|GET, POST|LocationCollection|
-|LocationItem          |/api/locations/<int:location_id>/|A single location address of a warehouse|GET, PUT, DELETE|LocationItem|
-|ItemCollection        |/api/items/|All items in stock|GET, POST|ItemCollection|
-|ItemItem              |/items/<item:item>/|A single item in stock|GET, PUT, DELETE|ItemItem|
-|WarehouseCollection   |/warehouses/|All warehouses|GET, POST|WarehouseCollection|
-|WarehouseManagement   |/warehouses/<warehouse:warehouse>/|As single warehouse|GET, PUT, DELETE|WarehouseManagement|
-|CatalogueCollection   |/catalogueEntries/|All catalogue listings|GET, POST|CatalogueCollection |
-|CatalogueManagement   |/catalogueEntries/<string:supplier>/|Modify or delete a catologue entry|GET, PUT, DELETE|CatalogueManagement|
-|SupplierByItemName    |/catalogueEntries/items/<string:item>/|Query for suppliers by item|GET|SupplierByItemName|
-|StockCollection       |/stocks/|All items in stock|GET, POST|StockCollection|
-|StockManagement       |/stocks/<stock:stock>/|Modify or delete items from stock|GET, PUT, DELETE|StockManagement|
+|LocationCollection    |/api/locations/|All addresses of warehouses|GET, POST|Yes|
+|LocationItem          |/api/locations/<int:location_id>/|A single location address of a warehouse|GET, PUT, DELETE|Yes|
+|ItemCollection        |/api/items/|All items in stock|GET, POST|Yes|
+|ItemItem              |/items/<item:item>/|A single item in stock|GET, PUT, DELETE|Yes|
+|WarehouseCollection   |/warehouses/|All warehouses|GET, POST|Yes|
+|WarehouseManagement   |/warehouses/<warehouse:warehouse>/|As single warehouse|GET, PUT, DELETE|Yes|
+|CatalogueCollection   |/catalogueEntries/|All catalogue listings|GET, POST|Yes |
+|CatalogueManagement   |/catalogueEntries/<string:supplier>/|Modify or delete a catologue entry|GET, PUT, DELETE|Yes|
+|SupplierByItemName    |/catalogueEntries/items/<string:item>/|Query for suppliers by item|GET|Yes|
+|StockCollection       |/stocks/|All items in stock|GET, POST|Yes|
+|StockManagement       |/stocks/<stock:stock>/|Modify or delete items from stock|GET, PUT, DELETE|Yes|
 
 ---
 
@@ -141,8 +141,8 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
-
+:pencil2: 
+During testng, we encountered type errors while checking the put methods of resource classes.
 ---
 
 ## REST conformance
@@ -160,7 +160,10 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: 
+Addressability:
+Uniform interface:
+Statelessness: 
 
 ---
 
@@ -192,6 +195,8 @@ We implemented URL converters for the Location, Warehouse, and Item resources.
 
 :pencil2: URL converters connect path parameters and the app’s logic for smoother interaction and more readable code. The converters also reduce errors later on by ensuring the URL parameters are in the correct format initially. We also don’t need to repeat the same code in multiple files. 
 A possible tradeoff might be from adding this additional step to processing which could reduce performance with high-traffic.
+
+We implemented converters for the Location, Warehouse, Item, Stock, and Catalogue resources.
 
 ---
 
