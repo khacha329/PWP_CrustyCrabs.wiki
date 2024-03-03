@@ -57,13 +57,16 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |LocationCollection    |/api/locations/|All addresses of warehouses|GET, POST|LocationCollection|
-|LocationItem          |/api/Locations/location_id/|A single location address of a warehouse|GET, PUT, DELETE|LocationItem|
+|LocationItem          |/api/locations/<int:location_id>/|A single location address of a warehouse|GET, PUT, DELETE|LocationItem|
 |ItemCollection        |/api/items/|All items in stock|GET, POST|ItemCollection|
-|ItemItem              |              |A single item in stock|GET, PUT, DELETE|ItemItem|
-|WarehouseCollection   |              |All warehouses|                      |             |
-|WarehouseItem         |              |As single warehouse|                      |             |
-|CatalogueEntry |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|ItemItem              |/items/<item:item>/|A single item in stock|GET, PUT, DELETE|ItemItem|
+|WarehouseCollection   |/warehouses/|All warehouses|GET, POST|WarehouseCollection|
+|WarehouseManagement   |/warehouses/<warehouse:warehouse>/|As single warehouse|GET, PUT, DELETE|WarehouseManagement|
+|CatalogueCollection   |/catalogueEntries/|All catalogue listings|GET, POST|CatalogueCollection |
+|CatalogueManagement   |/catalogueEntries/<string:supplier>/|Modify or delete a catologue entry|GET, PUT, DELETE|CatalogueManagement|
+|SupplierByItemName    |/catalogueEntries/items/<string:item>/|Query for suppliers by item|GET|SupplierByItemName|
+|StockCollection       |/stocks/|All items in stock|GET, POST|StockCollection|
+|StockManagement       |/stocks/<stock:stock>/|Modify or delete items from stock|GET, PUT, DELETE|StockManagement|
 
 ---
 
