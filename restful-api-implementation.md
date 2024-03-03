@@ -160,11 +160,12 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 ---
 
 :pencil2: 
-Addressability:
 
-Uniform interface:
+**Addressability:** Resources have a URL that points to their location in the database. For example, /api/items/<item:item>/ shows information stored about an item resource. URL converters are used for all resource classes to ensure addressability. 
 
-Statelessness: 
+**Uniform interface:** The application uses standard HTTP methods. For example, we use GET in resource collections to return all resources, POST to add new items, PUT to modify existing resources such as the stock information for items in a warehouse. DELETE is used to remove existing resources.  
+
+**Statelessness:** The API does not store any information on the server between requests. Each request must contain all requirred information needed for the application to perform the intended action and no session information is used.
 
 ---
 
@@ -215,27 +216,28 @@ Write a short description of your JSON schemas, including key decision making fo
 ---
 
 :pencil2: 
-*Location Schema:*
-latitude: "number"
-longitude: "number"
-country: "string", required
-postal_code: "string", required
-city: "string", required
-street: "string", required
 
-*Item Schema:*
-name: "string", required
-category: "string"
-weight: "number"
+**Location Schema:**
+*latitude:* "number"
+*longitude:* "number"
+*country:* "string", required
+*postal_code:* "string", required
+*city:* "string", required
+*street:* "string", required
 
-*Stock Schema:*
-quantity: "integer", required
-shelf_price: "number"
+**Item Schema:**
+*name:* "string", required
+*category:* "string"
+*weight:* "number"
 
-*Catalogue Schema:*
-supplier_name: "string", required
-min_order: "integer", required
-order_price: "number"
+**Stock Schema:**
+*quantity:* "integer", required
+*shelf_price:* "number"
+
+**Catalogue Schema:**
+*supplier_name:* "string", required
+*min_order:* "integer", required
+*order_price:* "number"
 
 
 
@@ -280,7 +282,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |:------: |:----------:|:----------------:|
 |Meetings|All|3h| 
 |Location Resource Implementation|Alexis Chambers|3h| 
-|Wiki|Alexis Chambers|1.5h| 
+|Wiki|Alexis Chambers|2h| 
 |||| 
 
 
