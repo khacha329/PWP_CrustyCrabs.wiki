@@ -284,6 +284,9 @@ Explain your authentication scheme here. Describe the authentication requirement
 |Meetings|All|3h| 
 |Location Resource Implementation|Alexis Chambers|3h| 
 |Wiki|Alexis Chambers|2h| 
-|||| 
+|Schema Validators / Serializer / Deserializer / Converter |Connor Reed|3h| 
+|ItemItem / ItemCollection + Tests | Connor Reed |9.5h|
+|DB constraints / Clean Code / Comments|Connor Reed|3h|
+
 
 
