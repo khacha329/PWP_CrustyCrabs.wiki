@@ -61,12 +61,15 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |ItemCollection        |/api/items/|All items in stock|GET, POST|Yes|
 |ItemItem              |/items/<item:item>/|A single item in stock|GET, PUT, DELETE|Yes|
 |WarehouseCollection   |/warehouses/|All warehouses|GET, POST|Yes|
-|WarehouseManagement   |/warehouses/<warehouse:warehouse>/|As single warehouse|GET, PUT, DELETE|Yes|
+|WarehouseManagement   |/warehouses/<int:warehouse>/|As single warehouse|GET, PUT, DELETE|Yes|
 |CatalogueCollection   |/catalogueEntries/|All catalogue listings|GET, POST|Yes |
-|CatalogueManagement   |/catalogueEntries/<string:supplier>/|Modify or delete a catologue entry|GET, PUT, DELETE|Yes|
-|SupplierByItemName    |/catalogueEntries/items/<string:item>/|Query for suppliers by item|GET|Yes|
+|CatalogueItem         |/catalogueEntries/supplier/<string:supplier>/item/<string:item>/|Modify or delete a catologue entry|GET, PUT, DELETE|Yes|
+|ItemList              |/catalogueEntries/item/<string:item>/|item name to filter catalogue entry|GET|Yes|
+|SupplierItemList      |/catalogueEntries/supplier/<string:supplier>/|Query for suppliers by item|GET|Yes|
 |StockCollection       |/stocks/|All items in stock|GET, POST|Yes|
-|StockManagement       |/stocks/<stock:stock>/|Modify or delete items from stock|GET, PUT, DELETE|Yes|
+|StockItem             |/stocks/<int:warehouse>/item/<string:item>/|Modify or delete items from stock|GET, PUT, DELETE|Yes|
+|ItemLookUp            |/stocks/item/<string:item>/|Stocks filtered by item name|GET|Yes|
+|WarehouseLookUp       |/stocks/warehouse/<int:warehouse>/|Stocks filtered by warehouse name|GET|Yes|
 
 ---
 
@@ -141,7 +144,10 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: During testng, we encountered type errors while checking the put methods of resource classes.
+:pencil2: 
+
+During testng, we encountered type errors while checking the put methods of resource classes.
+
 ---
 
 ## REST conformance
