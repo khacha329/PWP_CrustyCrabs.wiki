@@ -62,9 +62,9 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |ItemItem              |/items/<item:item>/|A single item in stock|GET, PUT, DELETE|Yes|
 |WarehouseCollection   |/warehouses/|All warehouses|GET, POST|Yes|
 |WarehouseManagement   |/warehouses/<warehouse:warehouse>/|As single warehouse|GET, PUT, DELETE|Yes|
-|CatalogueCollection   |/catalogueEntries/|All catalogue listings|GET, POST|Yes |
-|CatalogueManagement   |/catalogueEntries/<string:supplier>/|Modify or delete a catologue entry|GET, PUT, DELETE|Yes|
-|SupplierByItemName    |/catalogueEntries/items/<string:item>/|Query for suppliers by item|GET|Yes|
+|CatalogueCollection   |/catalogue/|All catalogue listings|GET, POST|Yes |
+|CatalogueManagement   |/catalogue/<string:supplier>/|Modify or delete a catologue entry|GET, PUT, DELETE|Yes|
+|SupplierByItemName    |/catalogue/items/<string:item>/|Query for suppliers by item|GET|Yes|
 |StockCollection       |/stocks/|All items in stock|GET, POST|Yes|
 |StockManagement       |/stocks/<stock:stock>/|Modify or delete items from stock|GET, PUT, DELETE|Yes|
 
