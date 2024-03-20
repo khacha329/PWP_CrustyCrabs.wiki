@@ -301,7 +301,7 @@ Distribution of both keys could be done through an external system and/or entity
 |DB constraints / Clean Code / Comments|Connor Reed|3h|
 |Stock + Catalogue + Warehouse methods | Khalil Chakal |12h|
 |Tests + Pylint cleaning | Khalil Chakal |10h|
-|Auth + Cache + Re-factor Tests for auth + db-relationship refactor | Talha Zeeshan |9h|
+|Auth + Cache + Re-factor Tests for auth + db-relationship refactor | Talha Zeeshan |10h|
 
 
 
