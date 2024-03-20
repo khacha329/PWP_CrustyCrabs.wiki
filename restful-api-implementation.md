@@ -263,7 +263,9 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: Our application relies on multiple resource classes with relevant collection classes. Caching has been implemented to improve performance by importing the cache module from the inventorymanager package and applied the @cache.cached() decorator to the get() methods of the resource classes.
+
+The current implementation of cache does not have an expiration time for ease of implementation. However to ensure the integrity of values stored in cache, we update the cache on every post,put and delete of a resource. To maintain cache consistency, we use the _clear_cache() method in the collection classes. This method is triggered whenever changes are made to the existing data using the relevant api calls. Specifically, the method relies on the delete() or delete_many() function of the cache module to remove the cached results for the current resource. 
 
 ---
 
@@ -280,7 +282,11 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: For our API we opted for two types of authentication keys: catalogue and warehouse. The role of the catalogue key is to have complete control over the catalogue resource but also function as sort of an admin key (has some admin privileges) since it can add/delete warehouses, while the warehouse key would be limited to acting on a single warehouse resource (meaning each warehouse has its own unique api-key). This choice follows naturally from the different levels of importance and rigidity of the different resources. Each warehouse manager would would have access to their unique warehouse api-key that would allow them to manage the warehouse operations and hence manage it as a separate/independent entity in a wider system. The catalogue key manages entries to the catalogue resources as-well as creation/deletion of warehouses. Deleting a warehouse would have big repercussions on the resources related to that warehouse stored in the database, and should be done only used by qualified and responsible personnel.
+
+In both cases, the restrictions only apply to POST, PUT and DELETE methods on the related resources, GET methods are always available without any key.
+
+Distribution of both keys could be done through an external system and/or entity that is not part of this inventory management system. Requirements for granting the keys could be defined by a third entity (e.g. K-Market IT Department), who could handle the distribution completely.
 
 ---
 
@@ -295,6 +301,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |DB constraints / Clean Code / Comments|Connor Reed|3h|
 |Stock + Catalogue + Warehouse methods | Khalil Chakal |12h|
 |Tests + Pylint cleaning | Khalil Chakal |10h|
+|Auth + Cache + Re-factor Tests for auth + db-relationship refactor | Talha Zeeshan |9h|
 
 
 
