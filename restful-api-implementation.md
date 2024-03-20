@@ -294,7 +294,6 @@ Explain your authentication scheme here. Describe the authentication requirement
 |ItemItem / ItemCollection + Tests | Connor Reed |9.5h|
 |Stock + Catalogue + Warehouse methods | Khalil Chakal |12h|
 |Tests + Pylint cleaning | Khalil Chakal |10h|
-|ItemItem / ItemCollection + Tests | Connor Reed |9.5h|
 |DB constraints / Clean Code / Comments|Connor Reed|3h|
 
 
