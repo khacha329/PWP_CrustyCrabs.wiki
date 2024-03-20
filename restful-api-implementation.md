@@ -57,19 +57,19 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |LocationCollection    |/api/locations/|All addresses of warehouses|GET, POST|Yes|
-|LocationItem          |/api/locations/<int:location_id>/|A single location address of a warehouse|GET, PUT, DELETE|Yes|
+|LocationItem          |/api/locations/<location:location_id>/|A single location address of a warehouse|GET, PUT, DELETE|Yes|
 |ItemCollection        |/api/items/|All items in stock|GET, POST|Yes|
 |ItemItem              |/items/<item:item>/|A single item in stock|GET, PUT, DELETE|Yes|
 |WarehouseCollection   |/warehouses/|All warehouses|GET, POST|Yes|
-|WarehouseManagement   |/warehouses/<int:warehouse>/|As single warehouse|GET, PUT, DELETE|Yes|
+|WarehouseManagement   |/warehouses/<warehouse:warehouse>/|As single warehouse|GET, PUT, DELETE|Yes|
 |CatalogueCollection   |/catalogue/|All catalogue listings|GET, POST|Yes |
-|CatalogueItem         |/catalogue/supplier/<string:supplier>/item/<string:item>/|Modify or delete a catologue entry|GET, PUT, DELETE|Yes|
-|ItemList              |/catalogue/item/<string:item>/|item name to filter catalogue entry|GET|Yes|
+|CatalogueItem         |/catalogue/supplier/<string:supplier>/item/<item:item>/|Modify or delete a catologue entry|GET, PUT, DELETE|Yes|
+|ItemList              |/catalogue/item/<item:item>/|item name to filter catalogue entry|GET|Yes|
 |SupplierItemList      |/catalogue/supplier/<string:supplier>/|Query for suppliers by item|GET|Yes|
 |StockCollection       |/stocks/|All items in stock|GET, POST|Yes|
-|StockItem             |/stocks/<int:warehouse>/item/<string:item>/|Modify or delete items from stock|GET, PUT, DELETE|Yes|
-|ItemLookUp            |/stocks/item/<string:item>/|Stocks filtered by item name|GET|Yes|
-|WarehouseLookUp       |/stocks/warehouse/<int:warehouse>/|Stocks filtered by warehouse name|GET|Yes|
+|StockItem             |/stocks/<warehouse:warehouse>/item/<item:item>/|Modify or delete items from stock|GET, PUT, DELETE|Yes|
+|ItemLookUp            |/stocks/item/<item:item>/|Stocks filtered by item name|GET|Yes|
+|WarehouseLookUp       |/stocks/warehouse/<warehouse:warehouse>/|Stocks filtered by warehouse name|GET|Yes|
 
 ---
 
