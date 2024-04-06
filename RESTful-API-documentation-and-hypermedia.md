@@ -61,8 +61,14 @@ Include a state diagram of your application, with all the application states. Ea
 </details>
 
 ---
+![](https://github.com/khacha329/PWP_CrustyCrabs/blob/main/images/Inventory_hypermedia.drawio.png)
 
-:pencil2: *Draw here your state machine diagram*
+All standard resources Catalogue, Location, Item, Warehouse, and Stock have the standard relations: "edit", "delete" and "collection".
+The corresponding collections have an "item" relation and an "add-X" custom relation to add a new X.
+
+Collections/items have relations to other collections/items such as "warehouse-all"/"warehouse" if they are related.
+
+There are 4 filtered collections, introducing 4 further custom relations such as "catalogue-supplier-all". 
 
 ---
 
@@ -125,7 +131,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Meeting|All|1h| 
+|Hypermedia Diagram + Fixing old code|Connor Reed| 7h| 
+|Hypermedia + Test for 6 resources|Connor Reed|9h| 
 |||| 
