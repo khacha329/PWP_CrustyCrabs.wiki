@@ -107,7 +107,7 @@ For all resources you must cover:
 :pencil2: <em>Put the link to your API documentation here</em>
 
 
----
+http://localhost:5000/apidocs/#/
 
 ## Justification on Hypermedia Implementation
 
@@ -133,5 +133,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 |:------: |:----------:|:----------------:|
 |Meeting|All|1h| 
 |Hypermedia Diagram + Fixing old code|Connor Reed| 7h| 
-|Hypermedia + Test for 6 resources|Connor Reed|9h| 
+|Hypermedia + Test for 6 resources|Connor Reed|9h|
+|Hypermedia + Test for 8 resources + Minor error fixes |Talha Zeeshan|12h|
+|swagger + doc directory setup + location resource documentation |Talha Zeeshan|3h|   
 |||| 
