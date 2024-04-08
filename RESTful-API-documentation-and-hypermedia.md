@@ -136,4 +136,4 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 |Hypermedia + Test for 6 resources|Connor Reed|9h|
 |Hypermedia + Test for 8 resources + Minor error fixes |Talha Zeeshan|12h|
 |swagger + doc directory setup + location resource documentation |Talha Zeeshan|3h|   
-|||| 
+|Swagger documentation + routing + Link relations|Alexis Chambers|5h|
