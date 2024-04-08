@@ -106,7 +106,7 @@ For all resources you must cover:
 
 :pencil2: <em>Put the link to your API documentation here</em>
 
-
+The Swagger documentation can be found at:
 http://localhost:5000/apidocs/#/
 
 ## Justification on Hypermedia Implementation
@@ -124,7 +124,16 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ---
 
 :pencil2: <em>Write your text here </em>
+The custom link relations we used are needed because the IANA standard link relations do not cover the specific use cases of this API.
 
+- items: This relation points to the Items Collection resource. It's needed because there's no standard relation that describes a collection of items in a warehouse management context. 
+- item: This relation points to a specific Item resource. It's needed because there's no standard relation that describes a specific item in a warehouse. 
+- warehouses: This relation points to the Warehouse Collection resource. It's needed because there's no standard relation that describes a collection of warehouses. 
+- warehouse: This relation points to a specific Warehouse resource. It's needed because there's no standard relation that describes a specific warehouse. 
+- catalogue: This relation points to the Catalogue Collection resource. It's needed because there's no standard relation that describes a collection of catalogue items. 
+- catalogue_item: This relation points to a specific Catalogue Item resource. It's needed because there's no standard relation that describes a specific item in a catalogue. 
+
+Connectedness in this API is achieved through the use of these link relations. Each resource returned by the API includes a self link that points to the resource itself, and items in collections include a link to the related resource. This allows clients to navigate from one resource to another without needing to construct URLs themselves, making the API easier to use and more discoverable. format this for a markdown file
 
 ---
 
