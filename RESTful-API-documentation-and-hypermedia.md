@@ -123,17 +123,20 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <em>Write your text here </em>
+:pencil2: 
+We used the Mason mediatype as it was presented in course materials as a dynamic way for clients to be able to discover how to use the api while using it making it more easily navigable. Using hypermedia controls significantly reduces the amount of code that needs to be repeated.
+
 The custom link relations we used are needed because the IANA standard link relations do not cover the specific use cases of this API.
 
-- items: This relation points to the Items Collection resource. It's needed because there's no standard relation that describes a collection of items in a warehouse management context. 
-- item: This relation points to a specific Item resource. It's needed because there's no standard relation that describes a specific item in a warehouse. 
-- warehouses: This relation points to the Warehouse Collection resource. It's needed because there's no standard relation that describes a collection of warehouses. 
-- warehouse: This relation points to a specific Warehouse resource. It's needed because there's no standard relation that describes a specific warehouse. 
-- catalogue: This relation points to the Catalogue Collection resource. It's needed because there's no standard relation that describes a collection of catalogue items. 
-- catalogue_item: This relation points to a specific Catalogue Item resource. It's needed because there's no standard relation that describes a specific item in a catalogue. 
+- items and item: These relations point to the Items Collection resource and a specific Item resource. They were needed because we didn't find a standard relation that describes a collection of items in a warehouse management context. . 
+- warehouses and warehouse: These relations are designated for the Warehouse Collection resource and a specific Warehouse resource. They're needed because there's no standard relation that describes a collection of warehouses. 
+- catalogue and catalogue_item: These relations connect to the Catalogue Collection resource and a specific Catalogue Item resource. They're needed because there's no standard relation that describes a collection of catalogue items. 
+- stock, stock_item, stock_item_collection: These relations points to the Stock Collection resource, stock items, and the collection of stock items. They're needed because there's no standard relation that works for managing inventory levels across different items and warehouses.
+- stock_warehouse_collection: This relation allows a client to look up stock item collections by warehouse. Since it has such a specific use in our API, it is not a standard in IANA.
+- locations and location: These relations points to the Location Collection resource and Location Items. It was used because IANA link relations lack a specific relation for geographical locations within the context of warehousing and item storage.
 
-Connectedness in this API is achieved through the use of these link relations. Each resource returned by the API includes a self link that points to the resource itself, and items in collections include a link to the related resource. This allows clients to navigate from one resource to another without needing to construct URLs themselves, making the API easier to use and more discoverable. format this for a markdown file
+
+Connectedness in achieved through the use of these link relations for our resources. Each resource returned by the API includes a self link that points to the resource itself, and items in collections include a link to the related resource. This allows clients to navigate from one resource to another without needing to construct URLs themselves, making the API easier to use.
 
 ---
 
@@ -146,3 +149,4 @@ Connectedness in this API is achieved through the use of these link relations. E
 |Hypermedia + Test for 8 resources + Minor error fixes |Talha Zeeshan|12h|
 |swagger + doc directory setup + location resource documentation |Talha Zeeshan|3h|   
 |Swagger documentation + routing + Link relations|Alexis Chambers|5h|
+|Wiki|Alexis Chambers|1.5h|
