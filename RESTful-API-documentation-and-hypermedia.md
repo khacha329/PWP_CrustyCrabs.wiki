@@ -32,18 +32,18 @@ In this chapter, the students&nbsp;<strong>must document their RESTful API. The 
 ---
 <details>
 <summary>
-:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 15 points)</strong>
+:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 18 points)</strong>
 </summary>
 
 <bloquote>
-You can get a maximum of 15 points after completing this section. More detailed evaluation is provided in the evaluation sheet in Lovelace.
+You can get a maximum of 18 points after completing this section. More detailed evaluation is provided in the evaluation sheet in Lovelace.
 </bloquote>
 
 </details>
 
 ---
 
-# RESTful API documentation
+# Hypermedia
 
 ## Resource relations
 <details>
@@ -71,35 +71,64 @@ Collections/items have relations to other collections/items such as "warehouse-a
 There are 4 filtered collections, introducing 4 further custom relations such as "catalogue-supplier-all". 
 
 ---
-
-## API Documentation
+## Hypermedia implementation 
 
 <details>
 <summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
+:computer:&nbsp;&nbsp;&nbsp;&nbsp; <strong>TODO: SOFTWARE TO DELIVER IN THIS SECTION</strong>
 </summary>
 
 <bloquote>
-<p>Use any of the tools presented in Exercise 3 to document the API. 
+<strong>The code repository must contain: </strong>
+<ol>
+	<li>The source code of the RESTful API incorporating hypermedia. The source coude should be documented using the same quality criteria in Deliverable 3. Please, remember to include original source if you have not written the code (even if you have used an AI).</li>
+	<li>Necessary scripts to run your server</li>
+	<li>The README.md file with all the information described in the Deliverable 3. </li>
+</ol></bloquote>
 
-For all resources you must cover:
-<ul>
-<li>The possible HTTP methods exposed by this resource</li>
-<li>The headers in the request and responses</li>
-<li>The media type utilized (in the response Content-Type header). If you are utilizing your own media-type you must describe it in the section Own media type implementation.</li>
-<li>The format of the HTTP request body (just for PUT/POST), providing a clear example. If necessary, comment the example.</li>
-<li>The format of the HTTP response body, providing a clear example. If necessary, comment the example.</li>
-<li>The error conditions, status code and format of the error response, providing a clear example.</li>
-<li><em>If you are using an hypermedia type you must provide the profile utilized, including:</em> 
-<ul>
-<li>Link relations. Include methods and format of the requests if they are defined in the media type. Use as much as possible IANA defined relations.</li>
-<li>Semantic descriptors. If you utilize a descriptor used in some other profile (e.g. <a href="http://schema.org/docs/schemas.html">schema.org</a>) provide the link. </li>
-<li>If you are extending other profiles, do not forget to link to the extended profile.</li></ul></li>
-</ul>
+</details>
 
+---
+:pencil2: *You do not need to write anything in this section, just complete the implementation.*
+
+---
+
+### RESTful API testing using hypermedia
+<details>
+<summary>
+:computer:&nbsp;&nbsp;&nbsp;&nbsp; <strong>TODO: SOFTWARE TO DELIVER IN THIS SECTION</strong>
+</summary>
+
+<bloquote>
+<strong>The code repository must contain: </strong>
+<ol>
+	<li>The code to test your RESTful API (Functional test)
+		<ul>
+			<li>The code of the test MUST be commented indicating what you are going to test in each test case.</li>
+			<li>The test must include values that force error messages</li>
+		</ul>
+	</li>
+	<li>The external libraries that you have used</li>
+	<li>We recommend to include a set of scripts to execute your tests.</li>
+	<li>A database file or the necessary files and scripts to automatically populate your database.</li>
+	<li>A <a href="documents/README.md">README.md</a> file containing:
+		<ul>
+			<li>Dependencies (external libraries)</li>
+			<li>Instructions on how to run the different tests for your application.</li>
+		</ul>
+	</li>
+</ol>
+Do not forget to include in the <a href="doc/README.md">README.md</a> the instructions on how to run your tests. Discuss briefly which were the main errors that you detected thanks to the functional testing.
+
+Remember that you MUST implement a functional testing suite. A detailed description of the input / output in the a REST client plugin.
+
+In this section it is your responsibility that your API handles requests correctly. All of the supported methods for each resource should work. You also need to show that invalid requests are properly handled, and that the response codes are correct in each situation.
 </bloquote>
 
 </details>
+
+---
+:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on  the main errors you have solved thanks to the functional tests.*
 
 ---
 
@@ -140,7 +169,7 @@ The custom link relations we used are needed because the IANA standard link rela
 - locations and location: These relations points to the Location Collection resource and Location Items. It was used because IANA link relations lack a specific relation for geographical locations within the context of warehousing and item storage.
 
 
-Connectedness in achieved through the use of these link relations for our resources. Each resource returned by the API includes a self link that points to the resource itself, and items in collections include a link to the related resource. This allows clients to navigate from one resource to another without needing to construct URLs themselves, making the API easier to use.
+Connectedness is achieved through the use of these link relations for our resources. Each resource returned by the API includes a self link that points to the resource itself, and items in collections include a link to the related resource. This allows clients to navigate from one resource to another without needing to construct URLs themselves, making the API easier to use.
 
 ---
 
