@@ -108,6 +108,10 @@ For all resources you must cover:
 
 The Swagger documentation can be found at:
 http://localhost:5000/apidocs/#/
+after the database has been initailized and the API is running locally as instructed in the [readme](https://github.com/khacha329/PWP_CrustyCrabs/blob/main/README.md)
+
+The documentation folder is located here: [inventorymanager/doc/](https://github.com/khacha329/PWP_CrustyCrabs/tree/main/inventorymanager/doc)
+
 
 ## Justification on Hypermedia Implementation
 
