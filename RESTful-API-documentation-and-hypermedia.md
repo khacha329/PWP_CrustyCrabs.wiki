@@ -63,6 +63,8 @@ Include a state diagram of your application, with all the application states. Ea
 ---
 ![](https://github.com/khacha329/PWP_CrustyCrabs/blob/main/images/Inventory_hypermedia.drawio.png)
 
+The API entrypoint offers 4 links to CatalogueCollections, ItemCollection, StockCollections, and WarehouseCollection. 
+
 All standard resources Catalogue, Location, Item, Warehouse, and Stock have the standard relations: "edit", "delete" and "collection".
 The corresponding collections have an "item" relation and an "add-X" custom relation to add a new X.
 
