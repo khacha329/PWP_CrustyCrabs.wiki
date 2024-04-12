@@ -180,8 +180,12 @@ You must provide a description of the service. You must clarify which are the go
 
 The goal of the service is to introduce printable qr codes that can be attached to items / boxes in the warehouse for tracking and identification.
 It can create QR codes when an item_name and a warehouse_id are passed. Here the corresponding stock will be requested from the inventorymanager API with it's for its further attributes and returned.
+
+![](https://github.com/khacha329/PWP_CrustyCrabs/blob/main/auxiliary_api/request_images/ItemNoExist.png)
+
 It can also read QR Codes which can be anywhere in the uploaded image. The service will return both the encoded information in the qr code (item_name, item_id, warehouse_id, quantity, and price as well as the price and quantity stored in the inventorymanager API in case it has changed. 
 
+![](https://github.com/khacha329/PWP_CrustyCrabs/blob/main/auxiliary_api/request_images/QrExample.png)
 ---
 
 ### Functional requirements
