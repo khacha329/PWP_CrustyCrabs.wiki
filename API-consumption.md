@@ -246,7 +246,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Meetings x 3|ALL|3h| 
-|Auxilery Service + Documentation|Connor Reed|9h| 
+|Auxiliery Service + Documentation|Connor Reed|9h| 
 |Client Foundation|Connor Reed|6h| 
 |||| 
 |||| 
