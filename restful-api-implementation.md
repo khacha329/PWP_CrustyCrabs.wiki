@@ -167,9 +167,37 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 :pencil2: 
 
-**Addressability:** Resources have a URL that points to their location in the database. For example, /api/items/<item:item>/ shows information stored about an item resource. URL converters are used for all resource classes to ensure addressability. 
+**Addressability:** Resources have a URL that points to their location in the database. For example, /api/items/<item:item>/ shows information stored about an item resource. URL converters are used for all resource classes to ensure addressability. In our design stocks and catalogues can be accessed via different URLs. for example /api/Stocks/ would get you all stocks available in the database whereas /api/stocks/<warehouse:warehouse>/item/<item:item>/ would return to you a single stock item. The api also offers the ability to "filter" stocks and catalogue by using for example /api/stocks/item/<item:item>/ would return selected stocks that contain the inputted item from all existing stocks.
 
-**Uniform interface:** The application uses standard HTTP methods. For example, we use GET in resource collections to return all resources, POST to add new items, PUT to modify existing resources such as the stock information for items in a warehouse. DELETE is used to remove existing resources.  
+**Uniform interface:** The application uses standard HTTP methods. For example, we use GET in resource collections to return all resources, POST to add new items, PUT to modify existing resources such as the stock information for items in a warehouse. DELETE is used to remove existing resources.  For instance, we use the GET method in /api/items/ to return the collection of existing items with their assigned atributes. To demonstrate this JSON would be the output of the pre-describe GET:
+
+[
+  {
+    "category": "electronics",
+    "item_id": 1,
+    "name": "Laptop",
+    "uri": "http://example.com/api/items/1",
+    "weight": 1
+  },
+  {
+    "category": "electronics",
+    "item_id": 2,
+    "name": "Smartphone",
+    "uri": "http://example.com/api/items/2",
+    "weight": 1
+  }
+]
+
+While similarly, using the POSt method on the same URL with a JSON body providing information about the added item will result in the addition of the item to the database (accounting for proper schema usage). Proper scehma examples are as follow:
+
+{
+  "category": "Electronics",
+  "item_id": 1,
+  "name": "Laptop",
+  "weight": 1.5
+}
+
+
 
 **Statelessness:** The API does not store any information on the server between requests. Each request must contain all requirred information needed for the application to perform the intended action and no session information is used.
 
