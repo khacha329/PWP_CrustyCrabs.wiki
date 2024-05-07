@@ -103,6 +103,9 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 :pencil2: *Add your diagrams here*
 
+![alt text](https://github.com/khacha329/PWP_CrustyCrabs/wiki/uploads/client_menu.png)
+
+
 ---
 
 ### Screen workflow
