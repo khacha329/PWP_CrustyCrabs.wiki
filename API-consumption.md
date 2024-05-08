@@ -59,7 +59,9 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+:pencil2: The client application that utilizes our Inventory API is meant to be deployed on a QR code scanning device. The Warehouse employees can use this application to perform inventory related tasks such as editing the quantity of a specific item in their warehouse, view information about items in other warehouses, change the price of an item in the warehouse. The client can also make requests to an auxiliary service to create and scan QR codes corresponding to a specific item. 
+
+The user is presented with menu options to manually enter stock information including the warehouse ID and the item name or scan the item's QR code as well as an option to exit the application. When the client receives the item information, the next menu displays options to change the quantity, price, print a QR code, view item info, view item info from other warehouses, and go back to the previous menu. When the options to change quantity or price are chosen, the client sends a PUT request to the API to update the item's information in the database. 
 
 ---
 
@@ -101,7 +103,6 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-:pencil2: *Add your diagrams here*
 
 ![alt text](https://github.com/khacha329/PWP_CrustyCrabs/wiki/uploads/client_menu.png)
 
