@@ -97,6 +97,7 @@ Four resources, such as Stock Item Collection, were also created to filter certa
 In retrospect, it makes more sense to achieve this with query parameters rather than four new resource classes.
 
 At some point we also started using Trello as a task board, this made cooperation much smoother. We should have done this earlier. 
+
 ---
 
 
@@ -158,6 +159,7 @@ Only rarely were they a bit frustrating when it was unclear what was required an
 
 While Discord was very nice to ask questions, it is not a reliable method of communication for most. 
 Would be nice if important information such as a canceled lecture would also be communicated via email.
+
 ---
 
 ## Resources allocation
