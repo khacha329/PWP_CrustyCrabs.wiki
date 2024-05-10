@@ -52,21 +52,21 @@ Explain how you would improve your RESTful API and your client application. Try 
 </details>
 
 ---
-We currently have and use three converters for warehouse, item, and location. A stock converter is a bit more complicated as it consists of two primary keys item_id and warehouse_id. Therefore we originally avoided writing a converter for it. This caused us lots of extra work & complexity down the line.
-If we continued to work on this project this should be changed.
+We currently have three converters for warehouse, item, and location. 
+A stock converter is a bit more complicated as it consists of two primary keys item_id and warehouse_id. Therefore we originally avoided writing a converter for it. This caused us lots of extra work & complexity down the line.
+If we continue to work on this project this should be changed.
 
-Some functionality in the client (for example qr code reading & generating) is only implemented in a dummy fashion as we use curses and can not directly display / upload images in this interface.
-To actually be able to use this in handheld devices one could consider writing a mobile app with a GUI.
+Some functionality in the client (for example qr code reading & generating) is only implemented in a dummy fashion as we use curses and can not directly display/upload images in this interface.
+One could consider writing a mobile app with a GUI to use in handheld devices instead.
 
-As the swagger documentation is in external files extending them is more effort and the quality is likely to degrade long-term. 
-For us this worked well as we kept the main code cleaner / sparser but for continued work it might make sense to include the swagger documentation directly in the code so it can be modified at the same time. 
+As the swagger documentation is in external files, extending them is more effort and the quality is likely to degrade long-term. 
+For us, this worked well as we kept the main code cleaner / sparser.
+For continued work, it might make sense to include the swagger documentation directly in the code so it can be modified simultaneously with code changes.  
 
 Reading QR codes is surprisingly computationally complex, at least with the chosen library.
 It usually takes 5-15 seconds to get a response.
-It could make senses to perform the qr-code upload and reading on an external server with to not block the auxilery API.
-This could for example be done with RabbitMQ.
-
-- location could be part of warehouse
+It could make sense to outsource the QR code reader to an external server to not block the auxiliary API.
+This could be done with RabbitMQ.
 
 
 ## Lessons learnt
@@ -84,13 +84,19 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
-A consistent resource identification would be useful, mostly we use IDs but since these are numerical without meaning we also implemented names for items. 
-In retrospect, we would use the ID for every resource as a primary key / identification but also have a readable unique name for every class to be displayed in URLs etc.
+A consistent resource identification would be useful, mostly we use IDs but since these are numerical without meaning, we also implemented names for items. This was very confusing at times.
+In retrospect, we would use the ID for every resource as a primary key/identification but also have a readable unique name for every class to be displayed in URLs.
 
--less resource classes
+We also made the mistake of having a high number of resource classes causing a lot of redundant work.
+Slightly altering the project to include fewer resources would have given us more time to focus on more complex features.
+Additionally, the topic that we chose was very similar to the running example. 
+This was because we chose our topic before knowing the example topic.
+Therefore we also had to make sure to differentiate ourselves from the example project to avoid being too similar which caused extra work. 
 
+Four resources, such as Stock Item Collection, were also created to filter certain collections, in this case, all stock that contains a certain item.
+In retrospect, it makes more sense to achieve this with query parameters rather than four new resource classes.
 
--filters with query parameters instead of new classes
+At some point we also started using Trello as a task board, this made cooperation much smoother. We should have done this earlier. 
 ---
 
 
@@ -109,7 +115,15 @@ Comment where you encountered the main difficulties while doing your project wor
 </details>
 
 ---
-Converters were confusing
+Converters were very confusing in the beginning as well as how all the files and folders in the project should be set up and how they work together.
+Foreign key references as well as how to create constraints were also difficult to grasp.
+Hypermedia, especially the API entry point, profiles, namespaces, and link-relations static file were also exotic at first.
+Creating the client interface was also difficult.
+First, we tried a standard CLI but quickly noticed that this would be very inconvenient to use.
+While better, CURSE was not a library any of us were familiar with and therefore needed some initial time investment. 
+
+The database and API implementation on the other hand were quite straightforward except for classes that have two primary keys such as stock.
+Implementing the auxiliary client went surprisingly well, though correctly using hypermedia relations seemed impossible at some points.
 
 
 
@@ -130,9 +144,20 @@ Make sincere comments about the course. How this course could be improved? What 
 </details>
 
 ---
+Hypermedia was very confusing for a long time before having extensively worked with it.
+This was especially annoying in the example project that we frequently used for guidance, as without understanding hypermedia the inclusion of it makes everything harder to follow.
+Maybe it would be possible to have release tags for the example project in GitHub for each deadline showing how the project could roughly look at that stage.
 
-That the example project contained hypermedia before we knew what hypermedia is was also very confusing.
-Maybe it would be possible to have release tags for each deadline how the project should look?
+The ratio of credits to effort is very high. Maybe it would be possible to cut out some content, for example further reduce the client, auxiliary API, and leave out RabbitMQ.
+It was one of the first projects to start last period and one of the last to end this period. This makes it "drag" on for quite some time.
+It might make sense to reduce the time and expectations for certain deadlines and have them end sooner.
+Also having the meetings with the teacher earlier after each deadline would be very helpful.
+
+The exercises are nice and force you to learn a lot if you want to complete them.
+Only rarely were they a bit frustrating when it was unclear what was required and multiple submissions were required before something passed.
+
+While Discord was very nice to ask questions, it is not a reliable method of communication for most. 
+Would be nice if important information such as a canceled lecture would also be communicated via email.
 ---
 
 ## Resources allocation
