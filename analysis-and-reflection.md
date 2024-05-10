@@ -52,11 +52,24 @@ Explain how you would improve your RESTful API and your client application. Try 
 </details>
 
 ---
+We currently have and use three converters for warehouse, item, and location. A stock converter is a bit more complicated as it consists of two primary keys item_id and warehouse_id. Therefore we originally avoided writing a converter for it. This caused us lots of extra work & complexity down the line.
+If we continued to work on this project this should be changed.
+
+Some functionality in the client (for example qr code reading & generating) is only implemented in a dummy fashion as we use curses and can not directly display / upload images in this interface.
+To actually be able to use this in handheld devices one could consider writing a mobile app with a GUI.
+
+As the swagger documentation is in external files extending them is more effort and the quality is likely to degrade long-term. 
+For us this worked well as we kept the main code cleaner / sparser but for continued work it might make sense to include the swagger documentation directly in the code so it can be modified at the same time. 
+
+Reading QR codes is surprisingly computationally complex....-> maybe extend to rabit mq server or sth to not block auxilery api
+
+-filters with query parameters instead of new classes
 
 
 
-:pencil2: *Write here your text*
+- location could be part of warehouse
 
+- 
 ---
 
 ## Lessons learnt
@@ -74,8 +87,8 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
-
-:pencil2: *Write here your text*
+A consistent resource identification would be useful, mostly we use IDs but since these are numerical without meaning we also implemented names for items. 
+In retrospect, we would use the ID for every resource as a primary key / identification but also have a readable unique name for every class to be displayed in URLs etc.
 ---
 
 
