@@ -61,16 +61,13 @@ To actually be able to use this in handheld devices one could consider writing a
 As the swagger documentation is in external files extending them is more effort and the quality is likely to degrade long-term. 
 For us this worked well as we kept the main code cleaner / sparser but for continued work it might make sense to include the swagger documentation directly in the code so it can be modified at the same time. 
 
-Reading QR codes is surprisingly computationally complex....-> maybe extend to rabit mq server or sth to not block auxilery api
-
--filters with query parameters instead of new classes
-
-
+Reading QR codes is surprisingly computationally complex, at least with the chosen library.
+It usually takes 5-15 seconds to get a response.
+It could make senses to perform the qr-code upload and reading on an external server with to not block the auxilery API.
+This could for example be done with RabbitMQ.
 
 - location could be part of warehouse
 
-- 
----
 
 ## Lessons learnt
 <details>
@@ -89,6 +86,11 @@ Discuss in this section the things that you would have done differently if you s
 
 A consistent resource identification would be useful, mostly we use IDs but since these are numerical without meaning we also implemented names for items. 
 In retrospect, we would use the ID for every resource as a primary key / identification but also have a readable unique name for every class to be displayed in URLs etc.
+
+-less resource classes
+
+
+-filters with query parameters instead of new classes
 ---
 
 
@@ -107,8 +109,9 @@ Comment where you encountered the main difficulties while doing your project wor
 </details>
 
 ---
+Converters were confusing
 
-:pencil2: *Write here your text*
+
 
 ---
 
@@ -128,14 +131,15 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+That the example project contained hypermedia before we knew what hypermedia is was also very confusing.
+Maybe it would be possible to have release tags for each deadline how the project should look?
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Wrost first version|Connor Reed|1.5h| 
+|Added own thoughs|Rest|0.5h| 
 |||| 
 |||| 
 |||| 
