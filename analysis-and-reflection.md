@@ -165,7 +165,7 @@ Would be nice if important information such as a canceled lecture would also be 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Wrost first version|Connor Reed|1.5h| 
+|Wrote first version|Connor Reed|1.5h| 
 |Added own thoughs|Rest|0.5h| 
 |||| 
 |||| 
