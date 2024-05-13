@@ -125,7 +125,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+![alt text](https://github.com/khacha329/PWP_CrustyCrabs/wiki/uploads/screen_workflow.drawio.png)
 
 ## Client implementation
 
