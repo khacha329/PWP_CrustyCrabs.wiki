@@ -96,6 +96,8 @@ Therefore we also had to make sure to differentiate ourselves from the example p
 Four resources, such as Stock Item Collection, were also created to filter certain collections, in this case, all stock that contains a certain item.
 In retrospect, it makes more sense to achieve this with query parameters rather than four new resource classes.
 
+We the name "Catalogue" for a resource that would more accurately described as "Catalogue_Entry", this was very confusing and we tried to fix it but did not managed to be consistent in the end reverting back to catalogue to avoid major refactoring. 
+
 At some point we also started using Trello as a task board, this made cooperation much smoother. We should have done this earlier. 
 
 ---
@@ -167,6 +169,6 @@ Would be nice if important information such as a canceled lecture would also be 
 |:------: |:----------:|:----------------:|
 |Wrote first version|Connor Reed|1.5h| 
 |Added own thoughs|Rest|0.5h| 
-|||| 
+|Added updated answer to deadlines|Connor Reed|1h| 
 |||| 
 |||| 
