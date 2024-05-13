@@ -175,5 +175,5 @@ While I enjoyed the rabbitMQ exercise, but I don't think it helped much to learn
 |Wrote first version|Connor Reed|1.5h| 
 |Added own thoughs|Rest|0.5h| 
 |Added updated answer to deadlines|Connor Reed|1h| 
-|||| 
+|Added comments and submitted DL4 update in Lovelace|Alexis Chambers|1h| 
 |||| 
