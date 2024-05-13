@@ -159,9 +159,14 @@ Also having the meetings with the teacher earlier after each deadline would be v
 The exercises are nice and force you to learn a lot if you want to complete them.
 Only rarely were they a bit frustrating when it was unclear what was required and multiple submissions were required before something passed.
 
+The exercise sessions where students could attend for help were probably intentionally a few days before the deadline, but I felt that they could have been closer to the submission date to avoid a flood of discord messages asking for help. Maybe reworking the submission dates for exercises and deliverables could help.
+
 While Discord was very nice to ask questions, it is not a reliable method of communication for most. 
 Would be nice if important information such as a canceled lecture would also be communicated via email.
 
+Tuudo was also unreliable for some of the lecture dates and locations.
+
+While I enjoyed the rabbitMQ exercise, but I don't think it helped much to learn about the client implementation.
 ---
 
 ## Resources allocation
