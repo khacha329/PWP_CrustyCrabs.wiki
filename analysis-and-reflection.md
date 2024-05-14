@@ -100,6 +100,8 @@ We the name "Catalogue" for a resource that would more accurately described as "
 
 At some point we also started using Trello as a task board, this made cooperation much smoother. We should have done this earlier. 
 
+Documenting the API using separate yaml files was quite time-consuming and repetitive. If we had to maintain documentation for a real API, modular swaggering might have been a better choice.
+
 ---
 
 
@@ -128,7 +130,7 @@ While better, CURSE was not a library any of us were familiar with and therefore
 The database and API implementation on the other hand were quite straightforward except for classes that have two primary keys such as stock.
 Implementing the auxiliary client went surprisingly well, though correctly using hypermedia relations seemed impossible at some points.
 
-
+While developing the client, we realized the mason controls we implemented in the API did not cover the cases we needed for the funtionality of modifying stock and items. This resulted in some hard coded client functions. With more foresight about what we wanted the client was going to accomplish, we could have implemented more useful mason controls for making changes to stock and items.
 
 ---
 
