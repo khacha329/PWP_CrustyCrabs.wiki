@@ -104,10 +104,8 @@ Draw a diagram of the client layout. Students can use any software they want to 
 ---
 
 
-![alt text](https://github.com/khacha329/PWP_CrustyCrabs/wiki/uploads/client_1.png)
 ![alt text](https://github.com/khacha329/PWP_CrustyCrabs/wiki/uploads/client_2.png)
 ![alt text](https://github.com/khacha329/PWP_CrustyCrabs/wiki/uploads/client_3.png)
-![alt text](https://github.com/khacha329/PWP_CrustyCrabs/wiki/uploads/client_4.png)
 
 ---
 
