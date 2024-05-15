@@ -169,6 +169,7 @@ Would be nice if important information such as a canceled lecture would also be 
 Tuudo was also unreliable for some of the lecture dates and locations.
 
 While I enjoyed the rabbitMQ exercise, but I don't think it helped much to learn about the client implementation.
+
 ---
 
 ## Resources allocation
