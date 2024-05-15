@@ -82,7 +82,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 
-:pencil2: *Draw your diagram here including a discussion of use cases*
+![alt text](https://github.com/khacha329/PWP_CrustyCrabs/wiki/uploads/use_case_pwp.drawio.png)
 
 ---
 
