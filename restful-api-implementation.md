@@ -310,6 +310,8 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
+EDIT: AUTHENTICATION MECHANISM HAS BEEN REMOVED FROM USAGE. EVEN THOUGH THE MECHANISM IS CODED, ITS FUNCTIONALITY IS NOT UTILIZED DUE TO BREAKAGE IN RANDOM RUNS. 
+
 :pencil2: For our API we opted for two types of authentication keys: catalogue and warehouse. The role of the catalogue key is to have complete control over the catalogue resource but also function as sort of an admin key (has some admin privileges) since it can add/delete warehouses, while the warehouse key would be limited to acting on a single warehouse resource (meaning each warehouse has its own unique api-key). This choice follows naturally from the different levels of importance and rigidity of the different resources. Each warehouse manager would would have access to their unique warehouse api-key that would allow them to manage the warehouse operations and hence manage it as a separate/independent entity in a wider system. The catalogue key manages entries to the catalogue resources as-well as creation/deletion of warehouses. Deleting a warehouse would have big repercussions on the resources related to that warehouse stored in the database, and should be done only used by qualified and responsible personnel.
 
 In both cases, the restrictions only apply to POST, PUT and DELETE methods on the related resources, GET methods are always available without any key.
