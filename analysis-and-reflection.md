@@ -183,4 +183,6 @@ While I enjoyed the rabbitMQ exercise, but I don't think it helped much to learn
 |Added own thoughs|Rest|0.5h| 
 |Added updated answer to deadlines|Connor Reed|1h| 
 |Added comments and submitted DL4 update in Lovelace|Alexis Chambers|1h| 
-|Added Comments| Talha Zeeshan | 1hr | 
+|Added Comments| Talha Zeeshan | 1hr |
+|Resolved comments from DL1,2,3| Khalil Chakal | 1hr |
+ 
