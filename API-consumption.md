@@ -254,3 +254,4 @@ Provide a diagram that shows how the service communicates with other parts in th
 |Client Foundation|Connor Reed|6h| 
 |Client functionality + documentation + client wiki|Alexis Chambers|24h|
 |Minor Error Handling + Pylinting| Talha Zeeshan| 2h | 
+|client functionality| Khalil Chakal| 8h | 
