@@ -93,6 +93,8 @@ Additionally, the topic that we chose was very similar to the running example.
 This was because we chose our topic before knowing the example topic.
 Therefore we also had to make sure to differentiate ourselves from the example project to avoid being too similar which caused extra work. 
 
+A more robust authentication mechanism would be more beneficial. The current one perhaps was too simplistic for what we wanted to do. In retrospect, I would pay more attention to it in the beginning of the project. Because in this case, the code base became large and complex with multiple resources, extremely thorough test cases etc... and so the implementation for it lagged behind and was not able to catch up.
+
 Four resources, such as Stock Item Collection, were also created to filter certain collections, in this case, all stock that contains a certain item.
 In retrospect, it makes more sense to achieve this with query parameters rather than four new resource classes.
 
@@ -130,7 +132,9 @@ While better, CURSE was not a library any of us were familiar with and therefore
 The database and API implementation on the other hand were quite straightforward except for classes that have two primary keys such as stock.
 Implementing the auxiliary client went surprisingly well, though correctly using hypermedia relations seemed impossible at some points.
 
-While developing the client, we realized the mason controls we implemented in the API did not cover the cases we needed for the funtionality of modifying stock and items. This resulted in some hard coded client functions. With more foresight about what we wanted the client was going to accomplish, we could have implemented more useful mason controls for making changes to stock and items.
+While developing the client, we realized the mason controls we implemented in the API did not cover the cases we needed for the functionality of modifying stock and items. This resulted in some hard coded client functions. With more foresight about what we wanted the client was going to accomplish, we could have implemented more useful mason controls for making changes to stock and items.
+
+The authentication system proved to be more complex than initially thought and its usage was stopped. The current one was used directly from the love-lace materials. As the code base grew and became more complex, it became harder to add authentication mechanism to the resources and its implementation started lagging behind. Also, the mechanism kept breaking at random runs and we were not able to figure out why that was.
 
 ---
 
@@ -155,7 +159,7 @@ Maybe it would be possible to have release tags for the example project in GitHu
 
 The ratio of credits to effort is very high. Maybe it would be possible to cut out some content, for example further reduce the client, auxiliary API, and leave out RabbitMQ.
 It was one of the first projects to start last period and one of the last to end this period. This makes it "drag" on for quite some time.
-It might make sense to reduce the time and expectations for certain deadlines and have them end sooner.
+It might make sense to reduce the time and expectations for certain deadlines and have them end sooner. Also, a bit more clarity in the grading criteria for each deadline would help a-lot. Even though the current descriptions are helpful and clarify most things, there were some instances where things were slightly vague and relied on how we interpreted the text presented.
 Also having the meetings with the teacher earlier after each deadline would be very helpful.
 
 The exercises are nice and force you to learn a lot if you want to complete them.
@@ -179,4 +183,4 @@ While I enjoyed the rabbitMQ exercise, but I don't think it helped much to learn
 |Added own thoughs|Rest|0.5h| 
 |Added updated answer to deadlines|Connor Reed|1h| 
 |Added comments and submitted DL4 update in Lovelace|Alexis Chambers|1h| 
-|||| 
+|Added Comments| Talha Zeeshan | 1hr | 
