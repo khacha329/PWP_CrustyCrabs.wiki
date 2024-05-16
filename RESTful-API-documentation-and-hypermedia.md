@@ -181,6 +181,6 @@ Connectedness is achieved through the use of these link relations for our resour
 |Meeting|All|1h| 
 |Hypermedia Diagram + Fixing old code|Connor Reed| 7h| 
 |Hypermedia + Test for 6 resources|Connor Reed|9h|
-|Hypermedia + Test for 8 resources + Minor error fixes |Talha Zeeshan|12h|
-|swagger + doc directory setup + location resource documentation |Talha Zeeshan|3h|   
-|Swagger documentation + routing + Link relations + wiki + fixes|Alexis Chambers|14h|
+|Hypermedia + Test for 8 resources + Minor error fixes |Talha Zeeshan|13h|
+|swagger + doc directory setup + location resource documentation |Talha Zeeshan|4h|   
+|Swagger documentation + routing + Link relations + wiki + fixes |Alexis Chambers|14h|
