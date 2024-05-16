@@ -184,4 +184,4 @@ Connectedness is achieved through the use of these link relations for our resour
 |Hypermedia + Test for 8 resources + Minor error fixes |Talha Zeeshan|13h|
 |swagger + doc directory setup + location resource documentation |Talha Zeeshan|4h|   
 |Swagger documentation + routing + Link relations + wiki + fixes |Alexis Chambers|14h|
-|Swagger documentation |Khalil Chakal|5h|
+|Swagger documentation |Khalil Chakal|4h|
