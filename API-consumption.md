@@ -253,4 +253,4 @@ Provide a diagram that shows how the service communicates with other parts in th
 |Auxiliery Service + Documentation|Connor Reed|9h| 
 |Client Foundation|Connor Reed|6h| 
 |Client functionality + documentation + client wiki|Alexis Chambers|24h|
-|||| 
+|Minor Error Handling + Pylinting| Talha Zeeshan| 2h | 
