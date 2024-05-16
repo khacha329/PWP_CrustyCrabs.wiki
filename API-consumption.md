@@ -252,5 +252,5 @@ Provide a diagram that shows how the service communicates with other parts in th
 |Meetings x 3|ALL|3h| 
 |Auxiliery Service + Documentation|Connor Reed|9h| 
 |Client Foundation|Connor Reed|6h| 
-|Client functionality + wiki|Alexis Chambers|20h|
+|Client functionality + documentation + client wiki|Alexis Chambers|24h|
 |||| 
